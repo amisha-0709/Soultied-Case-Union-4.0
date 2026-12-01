@@ -1,0 +1,11 @@
+[
+ {"event":"signed_up","at":"2026-11-27T20:58:12+05:30","user_id":"usr_20c4e8","country":"IN","timezone":"Asia/Kolkata","source":"reddit","consent":{"email":true,"push":false}},
+ {"event":"place_created","at":"2026-11-27T21:02:40+05:30","place_id":"plc_7f3a91","user_id":"usr_20c4e8","country":"IN","timezone":"Asia/Kolkata","source":"reddit"},
+ {"event":"invite_shared","at":"2026-11-27T21:14:05+05:30","place_id":"plc_7f3a91","user_id":"usr_20c4e8","country":"IN","timezone":"Asia/Kolkata","source":"reddit","channel":"whatsapp","consent":{"email":true,"push":false}},
+ {"event":"partner_joined","at":"2026-11-28T07:41:55+01:00","place_id":"plc_7f3a91","user_id":"usr_9b17d2","country":"DE","timezone":"Europe/Berlin","source":"invite"},
+ {"event":"letter_opened","at":"2026-11-28T22:10:00+05:30","place_id":"plc_7f3a91","both_opened":true},
+ {"event":"movie_night","at":"2026-11-29T21:30:00+05:30","place_id":"plc_7f3a91","minutes":64,"service":"netflix"},
+ {"event":"limit_reached","at":"2026-12-12T21:40:00+05:30","place_id":"plc_7f3a91","limit":"movie_nights_per_month"},
+ {"event":"plus_started","at":"2026-12-12T21:44:30+05:30","place_id":"plc_7f3a91","user_id":"usr_9b17d2","plan":"year"},
+ {"event":"went_quiet","at":"2027-01-20T00:00:00+05:30","place_id":"plc_c01d55","days_quiet":7}
+]

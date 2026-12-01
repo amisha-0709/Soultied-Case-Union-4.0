@@ -1,0 +1,71 @@
+{"at": "2026-11-27T15:30+00:00", "place_id": "plc_A_reminded", "what": "place_created", "source": "reddit"}
+{"at": "2026-11-27T15:42+00:00", "place_id": "plc_A_reminded", "what": "invite_shared", "channel": "whatsapp"}
+{"at": "2026-11-28T12:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "seat_nudge_1", "channel": "email", "to": "usr_aanya", "template": "seat_nudge_1-1"}
+{"at": "2026-11-28T21:30+00:00", "place_id": "plc_A_reminded", "what": "partner_joined", "hours_to_second_seat": 30.0, "reminders_cancelled": 1}
+{"at": "2026-11-28T21:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_aanya", "template": "welcome_pair-1"}
+{"at": "2026-11-28T21:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_rohan", "template": "welcome_pair-1"}
+{"at": "2026-11-29T00:30+00:00", "place_id": "plc_A_reminded", "what": "letter_opened"}
+{"at": "2026-11-27T16:30+00:00", "place_id": "plc_B_sametime", "what": "place_created", "source": "direct"}
+{"at": "2026-11-27T16:36+00:00", "place_id": "plc_B_sametime", "what": "invite_shared", "channel": "imessage"}
+{"at": "2026-11-27T18:30+00:00", "place_id": "plc_B_sametime", "what": "partner_joined", "hours_to_second_seat": 2.0, "reminders_cancelled": 2}
+{"at": "2026-11-27T17:30+00:00", "place_id": "plc_C_noconsent", "what": "place_created", "source": "search"}
+{"at": "2026-11-27T17:36+00:00", "place_id": "plc_C_noconsent", "what": "invite_shared", "channel": "copy_link"}
+{"at": "2026-11-27T18:30+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_b1", "template": "welcome_pair-1"}
+{"at": "2026-11-27T18:30+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_b2", "template": "welcome_pair-1"}
+{"at": "2026-11-27T19:30+00:00", "place_id": "plc_D_duplicate", "what": "place_created", "source": "instagram"}
+{"at": "2026-11-27T19:36+00:00", "place_id": "plc_D_duplicate", "what": "invite_shared", "channel": "whatsapp"}
+{"at": null, "place_id": "plc_D_duplicate", "what": "duplicate_ignored", "event": "invite_shared"}
+{"at": "2026-11-27T21:30+00:00", "place_id": "plc_E_outoforder", "what": "parked_until_place_exists", "event": "partner_joined"}
+{"at": "2026-11-27T20:30+00:00", "place_id": "plc_E_outoforder", "what": "place_created", "source": "search"}
+{"at": "2026-11-27T21:30+00:00", "place_id": "plc_E_outoforder", "what": "replaying_parked_event", "event": "partner_joined"}
+{"at": "2026-11-27T21:30+00:00", "place_id": "plc_E_outoforder", "what": "partner_joined", "hours_to_second_seat": 1.0, "reminders_cancelled": 1}
+{"at": "2026-11-27T21:30+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_e1", "template": "welcome_pair-1"}
+{"at": "2026-11-27T21:30+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_e2", "template": "welcome_pair-1"}
+{"at": null, "place_id": "plc_F_broken", "what": "dead_letter", "reason": "missing fields: user_id"}
+{"at": null, "place_id": "plc_F_badtz", "what": "dead_letter", "reason": "unknown timezone: 'Mars/Olympus_Mons'"}
+{"at": "2026-11-27T22:30+00:00", "place_id": "plc_F_self", "what": "place_created", "source": "search"}
+{"at": "2026-11-27T23:00+00:00", "place_id": "plc_F_self", "what": "dead_letter", "reason": "creator cannot fill their own second seat"}
+{"at": null, "place_id": null, "what": "dead_letter", "reason": "not valid JSON"}
+{"at": "2026-11-27T23:30+00:00", "place_id": "plc_G_quiet", "what": "place_created", "source": "direct"}
+{"at": "2026-11-27T23:36+00:00", "place_id": "plc_G_quiet", "what": "invite_shared", "channel": "whatsapp"}
+{"at": "2026-11-28T00:30+00:00", "place_id": "plc_G_quiet", "what": "partner_joined", "hours_to_second_seat": 1.0, "reminders_cancelled": 2}
+{"at": "2026-11-28T00:30+00:00", "place_id": "plc_F_self", "what": "sent", "kind": "share_prompt", "channel": "in_app", "to": "usr_f2", "template": "share_prompt-1"}
+{"at": "2026-11-28T00:30+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_g1", "template": "welcome_pair-1"}
+{"at": "2026-11-28T00:30+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "welcome_pair", "channel": "in_app", "to": "usr_g2", "template": "welcome_pair-1"}
+{"at": "2026-11-28T13:36+00:00", "place_id": "plc_C_noconsent", "what": "sent", "kind": "seat_nudge_1", "channel": "in_app", "to": "usr_c1", "template": "seat_nudge_1-2"}
+{"at": "2026-11-28T15:36+00:00", "place_id": "plc_D_duplicate", "what": "sent", "kind": "seat_nudge_1", "channel": "email", "to": "usr_d1", "template": "seat_nudge_1-1"}
+{"at": "2026-11-28T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_letter", "channel": "email", "to": "usr_b1", "template": "first_letter-1"}
+{"at": "2026-11-28T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_letter", "channel": "email", "to": "usr_b2", "template": "first_letter-1"}
+{"at": "2026-11-28T23:00+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_letter", "channel": "email", "to": "usr_e2", "template": "first_letter-1"}
+{"at": "2026-11-29T07:00+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_letter", "channel": "email", "to": "usr_g2", "template": "first_letter-1"}
+{"at": "2026-11-29T12:30+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_letter", "channel": "email", "to": "usr_e1", "template": "first_letter-1"}
+{"at": "2026-11-29T12:30+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_letter", "channel": "email", "to": "usr_g1", "template": "first_letter-1"}
+{"at": "2026-11-29T21:36+00:00", "place_id": "plc_C_noconsent", "what": "sent", "kind": "seat_nudge_2", "channel": "in_app", "to": "usr_c1", "template": "seat_nudge_2-1"}
+{"at": "2026-11-30T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_b1", "template": "first_game-1"}
+{"at": "2026-11-30T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_b2", "template": "first_game-1"}
+{"at": "2026-11-30T23:00+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_e2", "template": "first_game-1"}
+{"at": "2026-12-01T07:00+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_g2", "template": "first_game-1"}
+{"at": "2026-12-01T12:30+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_e1", "template": "first_game-1"}
+{"at": "2026-12-01T12:30+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_g1", "template": "first_game-1"}
+{"at": "2026-12-01T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_b1", "template": "first_movie_night-1"}
+{"at": "2026-12-01T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_b2", "template": "first_movie_night-1"}
+{"at": "2026-12-01T21:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_rohan", "template": "first_game-1"}
+{"at": "2026-12-01T23:00+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_e2", "template": "first_movie_night-1"}
+{"at": "2026-12-02T07:00+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_g2", "template": "first_movie_night-1"}
+{"at": "2026-12-02T12:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "first_game", "channel": "email", "to": "usr_aanya", "template": "first_game-1"}
+{"at": "2026-12-02T12:30+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_e1", "template": "first_movie_night-1"}
+{"at": "2026-12-02T12:30+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_g1", "template": "first_movie_night-1"}
+{"at": "2026-12-02T21:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_rohan", "template": "first_movie_night-1"}
+{"at": "2026-11-30T12:30+00:00", "place_id": "plc_D_duplicate", "what": "sent", "kind": "seat_nudge_2", "channel": "email", "to": "usr_d1", "template": "seat_nudge_2-1"}
+{"at": "2026-12-03T00:30+00:00", "place_id": "plc_G_quiet", "what": "stage3_handoff_plus_moment", "limit": "locked_escape_room", "both_seats": true}
+{"at": "2026-12-03T12:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "first_movie_night", "channel": "email", "to": "usr_aanya", "template": "first_movie_night-1"}
+{"at": "2026-12-04T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_b1", "template": "first_week_fire-1"}
+{"at": "2026-12-04T18:00+00:00", "place_id": "plc_B_sametime", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_b2", "template": "first_week_fire-1"}
+{"at": "2026-12-04T23:00+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_e2", "template": "first_week_fire-1"}
+{"at": "2026-12-05T07:00+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_g2", "template": "first_week_fire-1"}
+{"at": "2026-12-05T12:30+00:00", "place_id": "plc_E_outoforder", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_e1", "template": "first_week_fire-1"}
+{"at": "2026-12-05T12:30+00:00", "place_id": "plc_G_quiet", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_g1", "template": "first_week_fire-1"}
+{"at": "2026-12-05T21:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_rohan", "template": "first_week_fire-1"}
+{"at": "2026-12-06T12:30+00:00", "place_id": "plc_A_reminded", "what": "sent", "kind": "first_week_fire", "channel": "email", "to": "usr_aanya", "template": "first_week_fire-1"}
+{"at": "2026-12-06T07:00+00:00", "place_id": "plc_G_quiet", "what": "held_no_approved_wording", "kind": "comeback"}
+{"at": "2026-12-06T12:30+00:00", "place_id": "plc_G_quiet", "what": "held_no_approved_wording", "kind": "comeback"}

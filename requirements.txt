@@ -1,0 +1,2 @@
+tzdata          # time zone database (needed on Windows)
+anthropic       # optional: only used to draft new wording variants with Claude

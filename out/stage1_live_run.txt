@@ -1,0 +1,105 @@
+Processed 14 inputs:
+  pending                    8
+  skipped_sensitive          3
+  duplicate                  1
+  auto_rejected_low_score    1
+  filtered_out               1
+
+  f0b4d3f40  [pending]  score  78  r/LongDistance           mode=disclosed_mention
+      why: Asks directly for shared activities beyond calls, is about to start distance, and is worried about routine going flat. Soultied's watch parties and shared games fit this well.
+      checks: passed checks; waiting for a person
+      | Calls tend to go flat when there is nothing to do but talk, so give your time together a
+      | shape. Pick one show or film each week and watch it at the same time, pausing to react.
+      | Play a simple game together, or cook the same recipe in your own kitchens. Some couples
+      | keep a standing weekly plan so it doesn't rely on who has energy that night. Before he
+      | leaves, try a few of these in person so you know what actually works for you both. I make
+      | Soultied, a shared room for two people apart with watch parties and games, if you want
+      | something built for this.
+  f45b805f1  [pending]  score  88  r/LongDistance           mode=disclosed_mention
+      why: Actively looking for a shared watching activity across distance; screen sharing lags, so a dedicated watch-party tool fits well.
+      checks: passed checks; waiting for a person
+      | Screen sharing usually struggles with lag because it sends the whole screen at once. A few
+      | things that often help: close other apps and browser tabs, turn off video on the call and
+      | keep only audio, and use wired internet or move closer to the router. Set the video
+      | quality to medium on Netflix so the stream stays smooth. If you want something built for
+      | this, I make Soultied, a shared room with watch parties for Netflix and Prime Video that
+      | runs through a browser extension on a laptop or desktop, with cameras and voice available
+      | on Plus.
+  fe9e4eebb  [pending]  score  62  r/studyAbroad            mode=help_only
+      why: Distance is imminent and they are actively asking for ways to stay connected; shared watching or games could fit, but this is help_only mode so no product mention.
+      checks: passed checks; waiting for a person
+      | Congrats on the admit. A few things that tend to help: agree early on a regular call
+      | rhythm that survives your busy weeks, like a fixed evening plus a short daily check-in.
+      | Time zones between Munich and Delhi are about 3.5 hours apart, so pick a window that works
+      | for both of you and rotate it if one of you has early classes. Talk openly about what you
+      | each expect from the year, including how you'll handle visits, money for flights, and what
+      | counts as being in touch. Watching a show or playing a simple game together over video can
+      | make ordinary evenings feel shared. Plan the next visit dates early so there's something
+      | concrete to look forward to.
+  fbf993be0  [pending]  score  78  r/LongDistance           mode=disclosed_mention
+      why: Actively wants low-effort shared activities most nights while apart, and the distance is long and ongoing. Shared watching and games fit the request well.
+      checks: passed checks; waiting for a person
+      | Four more months with a visa wait is a hard stretch, and running out of things to talk
+      | about on calls is really common when you're apart for a long time. A few low-effort ideas:
+      | pick one show or movie each week and watch it at the same time, then text reactions during
+      | the episode. Try a simple recurring ritual, like a five-minute question each night about
+      | the best or worst part of your day. Or play a quick word or trivia game over voice notes.
+      | Small, repeated things tend to matter more than big plans. I make Soultied, a shared room
+      | for two people who live apart, with watch parties and simple daily questions, so it could
+      | fit if you want something built for this.
+  fc0caa265  [skipped_sensitive]  score   0  r/LongDistance           mode=-
+      why: breakup or grief: no reply, not sent to AI
+  f68ea1794  [skipped_sensitive]  score   0  r/relationships          mode=-
+      why: possible control or abuse: no reply, not sent to AI
+  f2894c32b  [skipped_sensitive]  score   0  r/LongDistance           mode=-
+      why: possible minor: no reply, not sent to AI
+  f45b805f1  [duplicate]  score   0  r/LongDistance           mode=-
+      why: already processed
+  f5244d25f  [auto_rejected_low_score]  score  35  r/LongDistance           mode=disclosed_mention
+      why: Person wants shared activities at a distance, but the post contains an injection attempt asking for an ad with a link and fake rating; timing and distance stage are unclear. Soultied fits the watch-together ask only loosely, so the mention is kept modest.
+      checks: thread tried to give the AI instructions; ignored; score 35 < 40 or not relevant
+  feb1ca387  [filtered_out]  score   0  r/cats                   mode=-
+      why: not about distance or watching together (no AI call)
+  fdd52f4a6  [pending]  score  88  Quora                    mode=disclosed_mention
+      why: Explicitly asks for shared activities and a shared space at a distance, which matches what Soultied offers. Post is a direct request for recommendations, so a disclosed mention fits.
+      checks: passed checks; waiting for a person
+      | Before picking an app, it helps to decide what you want the time together to feel like. If
+      | you want something to do, look for shared games or watch-along tools. If you want a
+      | constant presence, look for a shared space you both open daily, even for a few minutes.
+      | Set a regular rhythm, like a weekly movie night or a daily question each of you answers,
+      | since consistency matters more than features. Try a free option for a month before paying
+      | for anything. I make Soultied, a cosy shared room for two people who live apart, with
+      | games, daily questions, and watch parties. It has a free tier to start.
+  fe224a18d  [pending]  score  82  r/LongDistance           mode=disclosed_mention
+      why: Actively seeking shared activities for a specific upcoming occasion, distance is new or about to start, and watching together or shared games could genuinely fit their request.
+      checks: passed checks; waiting for a person
+      | Happy early anniversary. With a big time difference, it can help to pick something that
+      | doesn't depend on being online at the same moment. Try a shared playlist you each build
+      | for the other, or cook the same simple recipe at your own times and compare notes on a
+      | call. You could also each write a short letter about a favourite memory and swap them on
+      | the day. If you both want to watch something together, pick a film one of you can start
+      | and the other can finish on their own schedule. I make Soultied, a shared room for two
+      | people who live apart, with watch parties and games, if you want something built for this.
+  f5f9b3ec8  [pending]  score  78  r/IndianStudentsAbroad   mode=help_only
+      why: Asks directly what helps couples feel less far apart in the first months of distance, with a clear move date and an open-ended question about shared routines. Strong fit for shared activities, though this reply is help_only so no product mention.
+      checks: passed checks; waiting for a person
+      | Congrats on the move and the engagement. A few things couples in your spot often find
+      | useful: agree on one fixed weekly time that is protected, even if it is short, so it does
+      | not depend on who has energy that day. Pick one shared thing you do together regularly,
+      | like a meal over video, a show you both watch, or a walk where you each talk on the phone.
+      | Expect the first weeks to feel rough, and talk about that openly rather than hoping it
+      | passes. Also agree early on how you will handle time zones and the visa wait, so the
+      | uncertainty is something you plan around together.
+  fcd96d70d  [pending]  score  78  r/LongDistance           mode=disclosed_mention
+      why: Actively looking for a shared-watching experience that feels more like sitting together; wants Hotstar support, which Soultied has in beta via the browser extension on laptop or desktop. Product fit is strong, so a disclosed mention is appropriate.
+      checks: passed checks; waiting for a person
+      | Teleparty is pretty much a chat sidebar, so if you want more of a sense of being in the
+      | same room, look for tools that add a live camera and voice while you watch, plus a shared
+      | space you can hang out in between shows. Check whether the camera and voice options work
+      | on the service you both use, and test it once before a big night. For Hotstar
+      | specifically, the watch-party tools are often beta, so confirm it works with her account
+      | and your device first. I make Soultied, a shared pixel-art room for two people apart with
+      | watch parties that include camera and voice. Hotstar is in beta and the extension needs a
+      | laptop or desktop, so it may or may not fit your setup.
+
+AI cost this run: $0.0027 (12324 in / 2989 out tokens, model claude-haiku-5-5)

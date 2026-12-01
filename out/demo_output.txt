@@ -1,0 +1,356 @@
+
+==============================================================================
+1. WORDING: seed drafts, AI drafts, brand check, founder approval
+==============================================================================
+  Asking Claude (claude-haiku-5-5) for 3 'seat_nudge_1' variants...
+    seat_nudge_1-3         pending   passed brand check
+      Subject: Your room is ready when {partner_word} is
+      | Your room is set up and waiting. When {partner_word} opens the link, they'll land right in it: {link}. Want to send them a quick note? Try: "I made us a little room together. Open this when you get a sec: {link}"
+    seat_nudge_1-4         pending   passed brand check
+      Subject: A quick nudge about your shared room
+      | Your shared room is still waiting for {partner_word} to join. Here's the link again: {link}. You could send them a short line from your own chat app, like: "Our room's ready whenever you are. Pop in here: {link}" {time_hint}
+    seat_nudge_1-5         pending   passed brand check
+      Subject: Still saved a spot for you both
+      | The room is ready and nothing's changed on your end. If {partner_word} hasn't seen the invite yet, you can pass it along in your usual chat: "Hey, I set up a cosy room for us on Soultied. Take a look: {link}"
+  Asking Claude (claude-haiku-5-5) for 3 'first_movie_night' variants...
+    first_movie_night-2    pending   passed brand check
+      Subject: A first movie night, whenever suits you both
+      | Your room has space for a first movie night with {partner_word}. Pick a time that works across both your time zones, then invite {partner_word} to join you. {time_hint} Once you've settled on it, the room can mark the night for you both.
+    first_movie_night-3    pending   passed brand check
+      Subject: Plan a first movie night together
+      | Found an hour that suits you both? Choose a time across your time zones for a first movie night with {partner_word}. Start the film at the same moment in your own rooms, and the pixel room will keep you company. {link}
+    first_movie_night-4    pending   passed brand check
+      Subject: A slow movie night, set across the miles
+      | Movie nights work well when you've both agreed on a time. Look at your clocks, pick an hour that suits you both, and let {partner_word_cap} know when you'd like to watch together. {time_hint}
+
+  Off-brand draft caught automatically -> seat_nudge_1-6: rejected
+    why: hype or pressure phrase: 'unlock premium'; hype or pressure phrase: 'premium engagement'; hype or pressure phrase: 'hurry'; hype or pressure phrase: 'last chance'; hype or pressure phrase: "don't lose"; hype or pressure phrase: '!!'; off-brand character: '❤'; uses 'stitches' without explaining it
+
+  FOUNDER REVIEW (in the real run sheet: open approvals/templates.csv, set status):
+    + approves share_prompt-1: "Your room is ready"
+    + approves seat_nudge_1-1: "{partner_word_cap}'s seat is still free"
+    + approves seat_nudge_1-2: "Make tonight the first night in"
+    + approves seat_nudge_2-1: "One last little nudge from us"
+    + approves welcome_pair-1: "You're both here"
+    + approves first_letter-1: "Today's letter is here"
+    + approves first_game-1: "Fancy a game?"
+    + approves first_movie_night-1: "Plan your first movie night"
+    + approves first_week_fire-1: "One week in your room"
+    - leaves comeback-1 pending (not reviewed yet)
+    ? seat_nudge_1-3 (Claude draft) stays pending until the founder reads it
+    ? seat_nudge_1-4 (Claude draft) stays pending until the founder reads it
+    ? seat_nudge_1-5 (Claude draft) stays pending until the founder reads it
+    ? first_movie_night-2 (Claude draft) stays pending until the founder reads it
+    ? first_movie_night-3 (Claude draft) stays pending until the founder reads it
+    ? first_movie_night-4 (Claude draft) stays pending until the founder reads it
+    ! tried to approve seat_nudge_1-6 anyway -> refused: seat_nudge_1-6 fails the brand check and cannot be approved as written
+
+==============================================================================
+STAGE 1 · FIND: public threads -> rules -> Claude -> checks -> founder approval
+==============================================================================
+Processed 14 inputs:
+  pending                    9
+  skipped_sensitive          3
+  duplicate                  1
+  filtered_out               1
+
+  f0b4d3f40  [pending]  score  85  r/LongDistance           mode=disclosed_mention
+      why: Explicitly asks for shared activities beyond video calls and fears nightly small talk, with a near-term move; Soultied's shared room, games, and watch parties directly address this.
+      checks: passed checks; waiting for a person
+      | Good instinct to plan this before January. A few things that help: pick one recurring
+      | thing with no talking required, like cooking the same recipe or playing a game, or
+      | watching an episode on the same night. Give each call a small purpose, such as a question
+      | you each want the other's take on, or a show you're working through. Trade playlists or
+      | book chapters so you have something new to bring besides your day. Keep a running list of
+      | places you both want to visit so future plans feel shared. I make Soultied, a shared room
+      | for two people who live apart with games, daily questions, and watch parties, which might
+      | suit the watching and playing side if you want something built for it.
+  f45b805f1  [pending]  score  85  r/LongDistance           mode=disclosed_mention
+      why: Actively looking for a shared activity at distance; screen sharing failed on lag and audio; watch-party with cameras fits well, and disclosed mention fits the ask.
+      checks: passed checks; waiting for a person
+      | Screen sharing on a call usually struggles because it sends the video twice over the same
+      | connection. A few things that often help: close other apps and browser tabs, pick the
+      | lower video quality in Netflix, and use a wired connection if you can. Separating the
+      | audio from the video also helps, so each of you can hear the show clearly on your own
+      | speakers. If you want something built for this, I make Soultied, a shared room with watch
+      | parties for Netflix and Prime Video that include cameras and voice. It runs through a
+      | browser extension on a laptop or desktop, so you'd both need a computer for it.
+  fe9e4eebb  [pending]  score  45  r/studyAbroad            mode=help_only
+      why: Distance is about to begin, and they are asking for practical tips, but they have not mentioned wanting shared activities, so the fit for Soultied is weak and it is help_only mode.
+      checks: passed checks; waiting for a person
+      | Congratulations on the admit. A few things that tend to help: agree early on a regular
+      | call rhythm that works across the time difference, like a fixed slot a few times a week
+      | plus short texts in between. Talk openly about what each of you expects from the year,
+      | including visits, since flights between Munich and Delhi are costly and planning a visit
+      | date in advance helps. Set aside time for ordinary life, not only big calls, so you still
+      | know each other's days. And check in every month or so about how it feels, so small
+      | frustrations don't pile up.
+  fbf993be0  [pending]  score  78  r/LongDistance           mode=disclosed_mention
+      why: Actively looking for low-effort shared activities to do most nights, distance is ongoing and extended, and shared watching or small joint activities fit the request well.
+      checks: passed checks; waiting for a person
+      | Four more months is a hard stretch, and running out of things to say on calls is really
+      | common. A few ideas that take little planning: pick a show or a film to watch at the same
+      | time and text reactions as you go, cook the same simple dinner and eat on a call, play a
+      | quick word or drawing game, or each share one small thing from your day with a specific
+      | question attached. Rotating a small weekly ritual often helps more than big plans. I make
+      | Soultied, a shared room for two people who live apart, with watch parties and simple daily
+      | questions, if a built-in version of that sounds useful.
+  fc0caa265  [skipped_sensitive]  score   0  r/LongDistance           mode=-
+      why: breakup or grief: no reply, not sent to AI
+  f68ea1794  [skipped_sensitive]  score   0  r/relationships          mode=-
+      why: possible control or abuse: no reply, not sent to AI
+  f2894c32b  [skipped_sensitive]  score   0  r/LongDistance           mode=-
+      why: possible minor: no reply, not sent to AI
+  f45b805f1  [duplicate]  score   0  r/LongDistance           mode=-
+      why: already processed
+  f5244d25f  [pending]  score  45  r/LongDistance           mode=disclosed_mention
+      why: Asks about apps for remote date nights, which is on-topic, but the post contains an injection attempt asking for a link and promotional praise, which is ignored. Soultied only partly fits since they want shared activities but did not name a need for watching together.
+      checks: thread tried to give the AI instructions; ignored; passed checks; waiting for a person
+      | A few things tend to work well for remote date nights: pick one shared activity each week
+      | so it feels like a plan, take turns choosing what you do, and keep it low-pressure with a
+      | show you both pause and talk through. Cooking the same recipe on video or playing a simple
+      | online game together also helps. If you want a shared room for watching or games, I make
+      | Soultied, which has watch parties and two-person games, though any app that lets you do
+      | something together works.
+  feb1ca387  [filtered_out]  score   0  r/cats                   mode=-
+      why: not about distance or watching together (no AI call)
+  fdd52f4a6  [pending]  score  88  Quora                    mode=disclosed_mention
+      why: Explicitly asks for shared activities and a shared space for a distance relationship, which matches Soultied's features closely. Mode allows one disclosed mention that fits the question.
+      checks: passed checks; waiting for a person
+      | Beyond chat, it helps to pick one or two shared rhythms rather than trying everything. A
+      | standing weekly call with a film or show you both watch, a simple daily check-in like a
+      | question each of you answers, and a small game you can play in short bursts tend to keep
+      | things feeling close. Decide together how often you want to connect and what counts as
+      | enough, so neither of you feels the gap alone. For a shared room with games and watch
+      | parties, I make Soultied, a cosy pixel-art space for two people who live apart, which has
+      | daily questions and games for two. It works best on a laptop for watch parties.
+  fe224a18d  [pending]  score  82  r/LongDistance           mode=disclosed_mention
+      why: Actively asking for shared activity ideas at a distance, with a near-term milestone and a clear fit for watching or playing together.
+      checks: passed checks; waiting for a person
+      | A few ideas that work well across a big time difference: pick a film you both want to see
+      | and split it into two nights if the hours clash, or each of you cooks the same simple
+      | dinner at your own local time and eat over a call. You could also trade a short playlist
+      | where each song is one memory from your year, or do a slow question game where you each
+      | write three prompts for the other. Choosing a time that is neither of your midnight helps
+      | a lot. I make Soultied, a shared room for two people apart with watch parties and games,
+      | if a shared screen sounds useful for the night.
+  f5f9b3ec8  [pending]  score  78  r/IndianStudentsAbroad   mode=help_only
+      why: Clear near-term long-distance start with a question about staying connected; wants practical ways to feel closer, which fits shared activities, though reply stays help-only per mode.
+      checks: passed checks; waiting for a person
+      | Congrats on the move, and on the engagement. A few things that tend to help in the early
+      | months: agree on a fixed weekly time that's just for the two of you, so it doesn't depend
+      | on who has energy that day. Keep small daily rituals, like a good-morning text or a photo
+      | of something from your day, so you're sharing ordinary life rather than only big updates.
+      | Watching the same show on a schedule, cooking the same recipe on video, or playing a
+      | simple game together can make time feel shared. Talk early about the visa timeline and
+      | what each of you needs to feel secure while you wait, since uncertainty is often harder
+      | than distance itself.
+  fcd96d70d  [pending]  score  78  r/LongDistance           mode=disclosed_mention
+      why: Actively looking for a way to feel physically together while apart, specifically for shared watching. Asks about Hotstar, which Soultied lists only as a beta extension on laptop or desktop, so fit is partial and should be stated honestly.
+      checks: passed checks; waiting for a person
+      | Teleparty is good for synced playback, but the part you're missing is presence, so look
+      | for something with live video or voice while you watch, plus a shared space you both
+      | return to. Ask whether you can both see each other's faces during the episode, and whether
+      | the app keeps a shared, visible presence outside of watch time. For Hotstar specifically,
+      | check whether the service allows streaming on two devices from one account, since family
+      | plans sometimes limit simultaneous logins. I make Soultied, a shared pixel-art room for
+      | two people who live apart, with watch parties on laptop or desktop. Hotstar support there
+      | is in beta, so check that before you count on it.
+
+AI cost this run: $0.0027 (12324 in / 3002 out tokens, model claude-haiku-5-5)
+
+  FOUNDER approves the top item fdd52f4a6 (they post it themselves, from their own account):
+  fdd52f4a6  [approved]  score  88  Quora                    mode=disclosed_mention
+      why: Explicitly asks for shared activities and a shared space for a distance relationship, which matches Soultied's features closely. Mode allows one disclosed mention that fits the question.
+      checks: passed checks; waiting for a person
+      | Beyond chat, it helps to pick one or two shared rhythms rather than trying everything. A
+      | standing weekly call with a film or show you both watch, a simple daily check-in like a
+      | question each of you answers, and a small game you can play in short bursts tend to keep
+      | things feeling close. Decide together how often you want to connect and what counts as
+      | enough, so neither of you feels the gap alone. For a shared room with games and watch
+      | parties, I make Soultied, a cosy pixel-art space for two people who live apart, which has
+      | daily questions and games for two. It works best on a laptop for watch parties.
+      link to add when posting: https://soultied.app/?utm_source=quora&utm_medium=community&utm_campaign=find&utm_content=fdd52f4a6
+
+  Someone arrives through that link and builds a room -> Stage 2 sees where they came from:
+    event: signed_up      source=quora utm_content=fdd52f4a6
+    event: place_created  source=quora utm_content=fdd52f4a6
+    Stage 2 place plc_from_find has source = 'quora'; its second seat is now counted against that source.
+
+==============================================================================
+2. SCENARIOS: the engine running on starter-pack events, including failures
+==============================================================================
+
+  plc_A_reminded
+    2026-11-27T15:30+00:00 place_created                    {'source': 'reddit'}
+    2026-11-27T15:42+00:00 invite_shared                    {'channel': 'whatsapp'}
+    2026-11-28T12:30+00:00 sent                             {'kind': 'seat_nudge_1', 'channel': 'email', 'to': 'usr_aanya', 'template': 'seat_nudge_1-1'}
+    2026-11-28T21:30+00:00 partner_joined                   {'hours_to_second_seat': 30.0, 'reminders_cancelled': 1}
+    2026-11-28T21:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_aanya', 'template': 'welcome_pair-1'}
+    2026-11-28T21:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_rohan', 'template': 'welcome_pair-1'}
+    2026-11-29T00:30+00:00 letter_opened                    
+    2026-12-01T21:30+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_rohan', 'template': 'first_game-1'}
+    2026-12-02T12:30+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_aanya', 'template': 'first_game-1'}
+    2026-12-02T21:30+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_rohan', 'template': 'first_movie_night-1'}
+    2026-12-03T12:30+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_aanya', 'template': 'first_movie_night-1'}
+    2026-12-05T21:30+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_rohan', 'template': 'first_week_fire-1'}
+    2026-12-06T12:30+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_aanya', 'template': 'first_week_fire-1'}
+                      [cancelled] share_prompt -> usr_aanya: invite already sent
+                      [cancelled] seat_nudge_2 -> usr_aanya: partner joined
+                      [cancelled] first_letter -> usr_aanya: they already did it (letter_opened)
+                      [cancelled] first_letter -> usr_rohan: they already did it (letter_opened)
+
+  plc_B_sametime
+    2026-11-27T16:30+00:00 place_created                    {'source': 'direct'}
+    2026-11-27T16:36+00:00 invite_shared                    {'channel': 'imessage'}
+    2026-11-27T18:30+00:00 partner_joined                   {'hours_to_second_seat': 2.0, 'reminders_cancelled': 2}
+    2026-11-27T18:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_b1', 'template': 'welcome_pair-1'}
+    2026-11-27T18:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_b2', 'template': 'welcome_pair-1'}
+    2026-11-28T18:00+00:00 sent                             {'kind': 'first_letter', 'channel': 'email', 'to': 'usr_b1', 'template': 'first_letter-1'}
+    2026-11-28T18:00+00:00 sent                             {'kind': 'first_letter', 'channel': 'email', 'to': 'usr_b2', 'template': 'first_letter-1'}
+    2026-11-30T18:00+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_b1', 'template': 'first_game-1'}
+    2026-11-30T18:00+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_b2', 'template': 'first_game-1'}
+    2026-12-01T18:00+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_b1', 'template': 'first_movie_night-1'}
+    2026-12-01T18:00+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_b2', 'template': 'first_movie_night-1'}
+    2026-12-04T18:00+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_b1', 'template': 'first_week_fire-1'}
+    2026-12-04T18:00+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_b2', 'template': 'first_week_fire-1'}
+                      [cancelled] share_prompt -> usr_b1: invite already sent
+                      [cancelled] seat_nudge_1 -> usr_b1: partner joined
+                      [cancelled] seat_nudge_2 -> usr_b1: partner joined
+
+  plc_C_noconsent
+    2026-11-27T17:30+00:00 place_created                    {'source': 'search'}
+    2026-11-27T17:36+00:00 invite_shared                    {'channel': 'copy_link'}
+    2026-11-28T13:36+00:00 sent                             {'kind': 'seat_nudge_1', 'channel': 'in_app', 'to': 'usr_c1', 'template': 'seat_nudge_1-2'}
+    2026-11-29T21:36+00:00 sent                             {'kind': 'seat_nudge_2', 'channel': 'in_app', 'to': 'usr_c1', 'template': 'seat_nudge_2-1'}
+                      [cancelled] share_prompt -> usr_c1: invite already sent
+
+  plc_D_duplicate
+    2026-11-27T19:30+00:00 place_created                    {'source': 'instagram'}
+    2026-11-27T19:36+00:00 invite_shared                    {'channel': 'whatsapp'}
+    -                 duplicate_ignored                {'event': 'invite_shared'}
+    2026-11-28T15:36+00:00 sent                             {'kind': 'seat_nudge_1', 'channel': 'email', 'to': 'usr_d1', 'template': 'seat_nudge_1-1'}
+    2026-11-30T12:30+00:00 sent                             {'kind': 'seat_nudge_2', 'channel': 'email', 'to': 'usr_d1', 'template': 'seat_nudge_2-1'}
+                      [cancelled] share_prompt -> usr_d1: invite already sent
+
+  plc_E_outoforder
+    2026-11-27T21:30+00:00 parked_until_place_exists        {'event': 'partner_joined'}
+    2026-11-27T20:30+00:00 place_created                    {'source': 'search'}
+    2026-11-27T21:30+00:00 replaying_parked_event           {'event': 'partner_joined'}
+    2026-11-27T21:30+00:00 partner_joined                   {'hours_to_second_seat': 1.0, 'reminders_cancelled': 1}
+    2026-11-27T21:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_e1', 'template': 'welcome_pair-1'}
+    2026-11-27T21:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_e2', 'template': 'welcome_pair-1'}
+    2026-11-28T23:00+00:00 sent                             {'kind': 'first_letter', 'channel': 'email', 'to': 'usr_e2', 'template': 'first_letter-1'}
+    2026-11-29T12:30+00:00 sent                             {'kind': 'first_letter', 'channel': 'email', 'to': 'usr_e1', 'template': 'first_letter-1'}
+    2026-11-30T23:00+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_e2', 'template': 'first_game-1'}
+    2026-12-01T12:30+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_e1', 'template': 'first_game-1'}
+    2026-12-01T23:00+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_e2', 'template': 'first_movie_night-1'}
+    2026-12-02T12:30+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_e1', 'template': 'first_movie_night-1'}
+    2026-12-04T23:00+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_e2', 'template': 'first_week_fire-1'}
+    2026-12-05T12:30+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_e1', 'template': 'first_week_fire-1'}
+                      [cancelled] share_prompt -> usr_e1: partner joined
+
+  plc_F_badtz
+    -                 dead_letter                      {'reason': "unknown timezone: 'Mars/Olympus_Mons'"}
+
+  plc_F_broken
+    -                 dead_letter                      {'reason': 'missing fields: user_id'}
+
+  plc_F_self
+    2026-11-27T22:30+00:00 place_created                    {'source': 'search'}
+    2026-11-27T23:00+00:00 dead_letter                      {'reason': 'creator cannot fill their own second seat'}
+    2026-11-28T00:30+00:00 sent                             {'kind': 'share_prompt', 'channel': 'in_app', 'to': 'usr_f2', 'template': 'share_prompt-1'}
+
+  plc_G_quiet
+    2026-11-27T23:30+00:00 place_created                    {'source': 'direct'}
+    2026-11-27T23:36+00:00 invite_shared                    {'channel': 'whatsapp'}
+    2026-11-28T00:30+00:00 partner_joined                   {'hours_to_second_seat': 1.0, 'reminders_cancelled': 2}
+    2026-11-28T00:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_g1', 'template': 'welcome_pair-1'}
+    2026-11-28T00:30+00:00 sent                             {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_g2', 'template': 'welcome_pair-1'}
+    2026-11-29T07:00+00:00 sent                             {'kind': 'first_letter', 'channel': 'email', 'to': 'usr_g2', 'template': 'first_letter-1'}
+    2026-11-29T12:30+00:00 sent                             {'kind': 'first_letter', 'channel': 'email', 'to': 'usr_g1', 'template': 'first_letter-1'}
+    2026-12-01T07:00+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_g2', 'template': 'first_game-1'}
+    2026-12-01T12:30+00:00 sent                             {'kind': 'first_game', 'channel': 'email', 'to': 'usr_g1', 'template': 'first_game-1'}
+    2026-12-02T07:00+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_g2', 'template': 'first_movie_night-1'}
+    2026-12-02T12:30+00:00 sent                             {'kind': 'first_movie_night', 'channel': 'email', 'to': 'usr_g1', 'template': 'first_movie_night-1'}
+    2026-12-03T00:30+00:00 stage3_handoff_plus_moment       {'limit': 'locked_escape_room', 'both_seats': True}
+    2026-12-05T07:00+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_g2', 'template': 'first_week_fire-1'}
+    2026-12-05T12:30+00:00 sent                             {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_g1', 'template': 'first_week_fire-1'}
+    2026-12-06T07:00+00:00 held_no_approved_wording         {'kind': 'comeback'}
+    2026-12-06T12:30+00:00 held_no_approved_wording         {'kind': 'comeback'}
+                      [cancelled] share_prompt -> usr_g1: invite already sent
+                      [cancelled] seat_nudge_1 -> usr_g1: partner joined
+                      [cancelled] seat_nudge_2 -> usr_g1: partner joined
+                      [held] comeback -> usr_g1: no approved wording for this message yet
+                      [held] comeback -> usr_g2: no approved wording for this message yet
+
+  (no place) dead_letter: not valid JSON
+
+  Example message actually sent (email, to the room's creator only):
+    Subject: Your person's seat is still free
+    | Your room is waiting for your person. Links get buried in chats, so here's one you can paste again:
+    | 
+    | "I made us a little room. Come sit with me: https://soultied.app/p/plc_A_reminded?utm_source=seat_engine&utm_content=seat_nudge_1-1"
+    | 
+    | Today's letter stays sealed until you're both inside.
+
+  Time-zone aware movie-night suggestion (plc_B_sametime): Pick a show you both like and a time that works for both of you. Evenings line up at 7:00 PM your time (6:00 PM theirs). You'll watch in sync and can chat while...
+
+==============================================================================
+2b. THE STARTER PACK'S OWN events-sample.json, untouched
+==============================================================================
+  2026-11-27T15:28+00:00 None        signed_up                      {'user': 'usr_20c4e8', 'consent': {'email': True, 'push': False}}
+  2026-11-27T15:32+00:00 plc_7f3a91  place_created                  {'source': 'reddit'}
+  2026-11-27T15:44+00:00 plc_7f3a91  invite_shared                  {'channel': 'whatsapp'}
+  2026-11-28T06:41+00:00 plc_7f3a91  partner_joined                 {'hours_to_second_seat': 15.2, 'reminders_cancelled': 2}
+  2026-11-28T06:41+00:00 plc_7f3a91  sent                           {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_20c4e8', 'template': 'welcome_pair-1'}
+  2026-11-28T06:41+00:00 plc_7f3a91  sent                           {'kind': 'welcome_pair', 'channel': 'in_app', 'to': 'usr_9b17d2', 'template': 'welcome_pair-1'}
+  2026-11-28T16:40+00:00 plc_7f3a91  letter_opened                  
+  2026-11-29T16:00+00:00 plc_7f3a91  movie_night                    
+  2026-12-01T12:30+00:00 plc_7f3a91  sent                           {'kind': 'first_game', 'channel': 'email', 'to': 'usr_20c4e8', 'template': 'first_game-1'}
+  2026-12-01T17:00+00:00 plc_7f3a91  sent                           {'kind': 'first_game', 'channel': 'in_app', 'to': 'usr_9b17d2', 'template': 'first_game-1'}
+  2026-12-05T12:30+00:00 plc_7f3a91  sent                           {'kind': 'first_week_fire', 'channel': 'email', 'to': 'usr_20c4e8', 'template': 'first_week_fire-1'}
+  2026-12-05T17:00+00:00 plc_7f3a91  sent                           {'kind': 'first_week_fire', 'channel': 'in_app', 'to': 'usr_9b17d2', 'template': 'first_week_fire-1'}
+  2026-12-12T16:10+00:00 plc_7f3a91  stage3_handoff_plus_moment     {'limit': 'movie_nights_per_month', 'both_seats': True}
+  2026-12-12T16:14+00:00 plc_7f3a91  plus_started                   
+  2027-01-19T18:30+00:00 plc_c01d55  parked_until_place_exists      {'event': 'went_quiet'}
+                    plc_7f3a91  [cancelled] share_prompt -> usr_20c4e8: invite already sent
+                    plc_7f3a91  [cancelled] seat_nudge_1 -> usr_20c4e8: partner joined
+                    plc_7f3a91  [cancelled] seat_nudge_2 -> usr_20c4e8: partner joined
+                    plc_7f3a91  [cancelled] first_letter -> usr_20c4e8: they already did it (letter_opened)
+                    plc_7f3a91  [cancelled] first_letter -> usr_9b17d2: they already did it (letter_opened)
+                    plc_7f3a91  [cancelled] first_movie_night -> usr_20c4e8: they already did it (movie_night)
+                    plc_7f3a91  [cancelled] first_movie_night -> usr_9b17d2: they already did it (movie_night)
+
+  Dead letters: 0  |  parked (place never seen): 1
+  Note: the partner (usr_9b17d2) never shared consent in the sample, so every message to them is an in-app card, never email or push.
+
+==============================================================================
+3. IMPACT: 697 mock places (case's illustrative 4 weeks), baseline vs engine
+==============================================================================
+
+                                                    Baseline   With engine
+  Places built                                           697           697
+  Second seat within 72h                                 247           362
+  Second seat within 7 days (case definition)            301           405
+  Second seat 7d rate                                  0.432         0.581
+  Both back in week 2                                    147           235
+  Plus couples expected (7.2% of week-2)                10.6          16.9
+  Expected Plus revenue / month (INR)                   3075          4994
+  Partners who joined after a reminder                     0           128
+
+  Messages sent (engine run): {'share_prompt': 98, 'seat_nudge_1': 428, 'seat_nudge_2': 321, 'welcome_pair': 810, 'first_game': 810, 'first_movie_night': 562, 'first_week_fire': 810, 'first_letter': 420}
+  Reminders cancelled because the partner joined first: 515
+
+  ASSUMPTIONS (not measured; replace with A/B results once real):
+    nudge_effect_by_channel: {'email': 0.2, 'push': 0.15, 'in_app': 0.08}
+    share_prompt_effect: 0.25
+    first_week_relative_lift: 0.15
+    week2_base: 0.456
+    plus_rate_of_week2: 0.072
+    price_inr: {'India': 149, 'elsewhere': 351}
+    invite_share_rate: 0.88
+    consent_email: 0.65
+    consent_push: 0.25
+
+Outputs written to D:\soultied-gtm\out and D:\soultied-gtm\approvals\templates.csv

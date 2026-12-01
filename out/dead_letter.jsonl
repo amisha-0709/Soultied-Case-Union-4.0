@@ -1,0 +1,4 @@
+{"event": {"event": "place_created", "at": "2026-11-28T04:00:00+05:30", "place_id": "plc_F_broken"}, "reason": "missing fields: user_id"}
+{"event": {"event": "place_created", "at": "2026-11-28T04:00:00+05:30", "place_id": "plc_F_badtz", "user_id": "usr_f1", "timezone": "Mars/Olympus_Mons", "consent": {"email": true, "push": false}}, "reason": "unknown timezone: 'Mars/Olympus_Mons'"}
+{"event": {"event": "partner_joined", "at": "2026-11-28T04:30:00+05:30", "place_id": "plc_F_self", "user_id": "usr_f2", "timezone": "Asia/Kolkata", "consent": {"email": true, "push": false}}, "reason": "partner_joined from the creator's own account"}
+{"event": {"_unparseable": "{event: oops", "_line": 99}, "reason": "line 99 is not valid JSON"}

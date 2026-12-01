@@ -1,0 +1,128 @@
+{
+  "baseline": {
+    "places": 697,
+    "invites_shared": 599,
+    "second_seat_72h": 247,
+    "second_seat_72h_rate": 0.354,
+    "second_seat_7d": 301,
+    "second_seat_7d_rate": 0.432,
+    "median_hours_to_second_seat": 6.5,
+    "messages_by_status": {
+      "sent": 3464,
+      "cancelled": 1441,
+      "held": 308
+    },
+    "messages_sent_by_kind": {
+      "share_prompt": 98,
+      "seat_nudge_1": 401,
+      "seat_nudge_2": 359,
+      "welcome_pair": 602,
+      "first_letter": 343,
+      "first_game": 602,
+      "first_week_fire": 602,
+      "first_movie_night": 457
+    },
+    "reminders_cancelled_by_join": 438,
+    "dead_letters": 0,
+    "duplicates_ignored": 0,
+    "second_seat_7d_by_source": {
+      "direct": {
+        "places": 139,
+        "rate": 0.597
+      },
+      "instagram": {
+        "places": 135,
+        "rate": 0.4
+      },
+      "product_hunt": {
+        "places": 92,
+        "rate": 0.239
+      },
+      "reddit": {
+        "places": 124,
+        "rate": 0.46
+      },
+      "search": {
+        "places": 207,
+        "rate": 0.411
+      }
+    },
+    "week2_couples": 147,
+    "week2_rate_of_second_seats": 0.488,
+    "plus_couples_expected": 10.6,
+    "plus_monthly_revenue_inr_expected": 3075,
+    "joined_after_a_reminder": 0
+  },
+  "with_engine": {
+    "places": 697,
+    "invites_shared": 632,
+    "second_seat_72h": 362,
+    "second_seat_72h_rate": 0.519,
+    "second_seat_7d": 405,
+    "second_seat_7d_rate": 0.581,
+    "median_hours_to_second_seat": 23.1,
+    "messages_by_status": {
+      "sent": 4339,
+      "cancelled": 1672,
+      "held": 340
+    },
+    "messages_sent_by_kind": {
+      "share_prompt": 98,
+      "seat_nudge_1": 428,
+      "seat_nudge_2": 321,
+      "welcome_pair": 810,
+      "first_letter": 480,
+      "first_game": 810,
+      "first_movie_night": 582,
+      "first_week_fire": 810
+    },
+    "reminders_cancelled_by_join": 515,
+    "dead_letters": 0,
+    "duplicates_ignored": 0,
+    "second_seat_7d_by_source": {
+      "direct": {
+        "places": 139,
+        "rate": 0.777
+      },
+      "instagram": {
+        "places": 135,
+        "rate": 0.541
+      },
+      "product_hunt": {
+        "places": 92,
+        "rate": 0.413
+      },
+      "reddit": {
+        "places": 124,
+        "rate": 0.573
+      },
+      "search": {
+        "places": 207,
+        "rate": 0.556
+      }
+    },
+    "week2_couples": 235,
+    "week2_rate_of_second_seats": 0.58,
+    "plus_couples_expected": 16.9,
+    "plus_monthly_revenue_inr_expected": 4994,
+    "joined_after_a_reminder": 128
+  },
+  "assumptions": {
+    "nudge_effect_by_channel": {
+      "email": 0.2,
+      "push": 0.15,
+      "in_app": 0.08
+    },
+    "share_prompt_effect": 0.25,
+    "first_week_relative_lift": 0.15,
+    "week2_base": 0.456,
+    "plus_rate_of_week2": 0.072,
+    "price_inr": {
+      "India": 149,
+      "elsewhere": 351
+    },
+    "invite_share_rate": 0.88,
+    "consent_email": 0.65,
+    "consent_push": 0.25
+  }
+}
