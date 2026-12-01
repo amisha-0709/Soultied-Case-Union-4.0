@@ -2,7 +2,7 @@
 
 Team Signalforge (Amisha, Justin, Nitin, Harshit) · 2 Dec 2026
 
-The machine runs Stage 1 (FIND) and Stage 2 (SEAT). It needs about 3 founder hours a week and costs under ₹600 a month. A person approves every word before it reaches anyone.
+The machine runs Stage 1 (FIND) and Stage 2 (SEAT). It needs about 3 founder hours a week and costs under ₹600 a month. A person approves every word before it reaches anyone. Setup and commands: [README](../README.md).
 
 ## What runs when
 
@@ -43,16 +43,3 @@ All costs are estimates except the live Claude run.
 4. **Community rules go stale.** Fix: the monthly re-check.
 
 Stage 2 approval time does not grow with volume, because wording is approved once, not per message.
-
-## Commands
-
-Put the API key in a local `.env` file as `ANTHROPIC_API_KEY=…`. Never share or commit it.
-
-| Task | Command |
-| --- | --- |
-| Set up | `pip install -r requirements.txt` |
-| Check Claude works | `python -m find_engine check claude-haiku-5-5` |
-| Daily Stage 1 run | `python -m find_engine run`, then `python -m find_engine list` |
-| Decide a draft | `python -m find_engine approve <id>` (or `reject <id>`; `posted <id> <url>` after posting) |
-| Full demo | `python run_demo.py` |
-| Rule tests and message audit | `python -m unittest discover tests` and `python tests/audit_cohort.py` |
